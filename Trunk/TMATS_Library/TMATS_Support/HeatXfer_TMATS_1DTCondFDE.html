@@ -49,7 +49,7 @@
     To compute the output values, this block utilizes an explicit finite 
     difference method to determine the effects of heat transfer. It is important
     to note that the units must be specified consistently while using this block
-    (i.e. If temperature is in Celsius all temperature units must in Celsius)
+    (i.e. If temperature is in Celsius all temperature units must be in Celsius)
     and that the export values are calculated based on a single time step. 
     If additional dynamic behavior is required, a Simulink Memory block may
     be used to update the temperature initial conditions.
@@ -65,7 +65,7 @@
     $$ Fo = \frac{dt* \alpha}{dx^2}$$
     
     In the first equation, <i>X</i> is the width of the plate and <i>N</i> 
-    is the number of nodes. The other variables are properites of the plate.
+    is the number of nodes. The other variables are properties of the plate.
     All of these values are specified by the user and can be adjusted by 
     double clicking the block and editing the corresponding values. 
 </p>
@@ -78,7 +78,7 @@
     $$T_m^{p+1} = Fo*\left(T_{m+1}^p + T_{m-1}^p\right) + (1- 2*Fo)*T_m^p$$
     
     As seen in the above equation, the unknown temperatures for the new
-    time step are determine by the known temperature values from the previous 
+    time step are determined by the known temperature values from the previous 
     time step, making the method explicit. Additionally, <i>m</i> represents
     the location of the node and <i>p</i> represents the time dependence. New 
     time step values are represented by <i>p+1</i> while the old time step 
